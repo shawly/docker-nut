@@ -22,9 +22,9 @@ env:
   IMAGE_NAME: nut
   IMAGE_TITLE: NUT
   IMAGE_DESCRIPTION: Docker container for NUT, a network server for Tinfoil
-  APP_VERSION: "b4b9377"
-  COMMIT_REF: "b4b9377b5113d00675c40c28b1c218c10ac66838"
-  COMMIT_REF_SHORT: "b4b9377"
+  APP_VERSION: "f604ee7"
+  COMMIT_REF: "f604ee7ea7e4a0d53324c6c3338d152c4da2b425"
+  COMMIT_REF_SHORT: "f604ee7"
 
 jobs:
   # Run tests.
